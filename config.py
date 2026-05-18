@@ -1,6 +1,6 @@
 # ── Bot credentials ─────────────────────────────────────────────
 BOT_TOKEN = "8946514101:AAEbqtcSwxSyfFh9SGHyRU5CBW62pnvHC0Q"
-ADMIN_USER_ID = 1286115862
+ADMIN_USER_ID = 1303154594
 
 # ── Database (Supabase PostgreSQL) ──────────────────────────────
 DATABASE_URL = "postgresql://postgres.slsoeonkindqamndrxia:Bakhromov2010@aws-1-ap-southeast-1.pooler.supabase.com:5432/postgres"
